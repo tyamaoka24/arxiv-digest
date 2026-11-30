@@ -1,0 +1,76 @@
+{
+  "total_fetched": 400,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.35098",
+      "title": "Chiral Gauge Theory on a Computer",
+      "authors": [
+        "Timothy Cohen",
+        "Kara Farnsworth",
+        "Rachel Houtz",
+        "James Ingoldby",
+        "Markus A. Luty"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-lat"
+      ],
+      "url": "https://arxiv.org/abs/2611.35098",
+      "abstract": "We give a completely gauge-fixed Hamiltonian formulation of a general anomaly-free 1+1 dimensional $U(1)$ chiral gauge theory on $S^1 \\times \\mathbb{R}$ and use it to obtain numerical results for the spectrum of the Schwinger model and the '345 model' using Hamiltonian truncation. The Hamiltonian describes fermions interacting through a Coulomb term and coupled to a dynamical gauge zero mode. We give an explicit description of the physical states and formulas for the matrix elements of the Hamiltonian and other gauge invariant operators. The gauge anomalies of the theory appear as consistency conditions on the formulation, and the 't Hooft anomalies are reproduced. Our construction makes clear that $\\bar{\\theta}$ is a parameter of the quantum theory rather than a state-dependent quantity. The numerical results obtained in the fermionic description (obtained on a laptop) agree accurately with the bosonized solution, which we review.",
+      "score": 94,
+      "reason": "🎯 3450模型の兄弟「345模型」を含むアノマリーフリーU(1)カイラルゲージ理論のハミルトニアン定式化🧮 軸性荷・'t Hooftアノマリー研究に直結 🔥",
+      "summary": "S¹上で完全ゲージ固定したハミルトニアンを構成し、Hamiltonian truncationでSchwinger模型・345模型のスペクトルを計算。ゲージアノマリーが整合性条件として現れる。"
+    },
+    {
+      "arxiv_id": "2611.36666",
+      "title": "Non-abelian lattice chiral symmetry from continuous anyon chains",
+      "authors": [
+        "Christian Copetti"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el",
+        "hep-lat"
+      ],
+      "url": "https://arxiv.org/abs/2611.36666",
+      "abstract": "We construct (1+1)d quantum rotor lattice models with an exact non-abelian chiral symmetry and a tensor-product Hilbert space. Our construction applies the anyon-chain formalism to continuous symmetry categories with nontrivial 't Hooft anomalies. Our models generalize the modified Villain model and descend directly from the categorical input of the anyon chain. We provide evidence that our Hamiltonian flows to the critical Wess--Zumino--Witten model in the continuum limit.",
+      "score": 91,
+      "reason": "🧩 厳密な非可換カイラル対称性を持つ格子模型をテンソル積Hilbert空間で構成 🔗 格子上のアノマリー実現という中心テーマに直結 ✨",
+      "summary": "連続対称性圏へのanyon chain形式の適用で't Hooftアノマリーを持つ(1+1)d rotor格子模型を構築。modified Villainを一般化し、WZW模型への連続極限を示唆。"
+    },
+    {
+      "arxiv_id": "2611.35862",
+      "title": "Fermionic anomalies in 1+1 dimensions from a categorical point of view",
+      "authors": [
+        "Kotaro Kawasumi",
+        "Yuji Tachikawa"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el"
+      ],
+      "url": "https://arxiv.org/abs/2611.35862",
+      "abstract": "One way to understand the anomaly of finite group symmetries of bosonic systems in 1+1 dimensions is to consider fusion categories whose simple objects are all invertible. We develop an analogous description for the fermionic case using super fusion categories. It turns out that, due to the possible existence of Majorana zero modes, we need to slightly weaken the condition that all simple objects are invertible. We show that the analysis of super fusion categories where all simple objects are `weakly invertible' perfectly reproduces the known classification of fermionic anomalies in 1+1 dimensions using spin bordism groups.\n  Along the way, we also review the relation between symmetries of quantum systems in 1+1 dimensions and fusion categories, both from the point of view of topological line operators and from the point of view of endomorphisms of the algebra of local operators. We will provide explicit examples of the latter constructions in the appendices.",
+      "score": 87,
+      "reason": "📐 立川らによる1+1次元フェルミオンアノマリーの圏論的理解 🌀 Majorana零モードの扱いが格子フェルミオンの対称性議論にも示唆的 💡",
+      "summary": "super fusion category で 'weakly invertible' な単純対象を許すことで、spin bordism によるフェルミオンアノマリー分類を再現。線演算子と局所演算子代数の両面から解説。"
+    },
+    {
+      "arxiv_id": "2611.37715",
+      "title": "Casimir effect of symmetrically gapped chiral fermions",
+      "authors": [
+        "C. W. J. Beenakker"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2611.37715",
+      "abstract": "The Casimir effect (the emergence of a force from confined quantum vacuum fluctuations) is a sensitive probe of the reflection of massless particles by gapped boundaries. Here we study the effect in the context of symmetric mass generation (SMG), the opening of an excitation gap by interactions without the breaking of a symmetry. The reflection of massless chiral fermions by an SMG-gapped region then involves composite many-body excitations, in order to preserve the ${\\rm U}$(1) symmetry of charge conservation. We apply a recently developed sine-Gordon bosonization of the Wang & Wen model of SMG (the one-dimensional charge 3-4-5-0 chiral fermion model) to compute the Casimir force between two gapped regions separated by a gapless interval of length $L$. For large $L$ the force decays as $1/L^2$, with a coefficient that depends on the conserved charges of the junction. For small $L$ it is governed by the Luttinger parameter $K\\in(0,2/5)$ of the repulsive Hubbard interaction: When $K>1/5$ the force increases $\\propto L^{2-10K}$ as $L\\rightarrow 0$, while for $K<1/5$ it reaches a finite value at contact, which we obtain directly from the bulk energy density of the sine-Gordon model. At $K=1/5$ the model maps onto a superconducting Josephson junction, with the conserved charges playing the role of the conserved spin of the superconductor and the phase of the gapping interaction in the role of the superconducting phase. This mapping gives the full dependence of the Casimir force on $L$, including a logarithmic increase in the short-junction regime.",
+      "score": 86,
+      "reason": "⚡ 3-4-5-0カイラルフェルミオン模型の対称質量生成(SMG)ギャップ境界を扱う🧲 カイラルゲージ理論の格子化と境界モードに関連 🔍",
+      "summary": "Wang-Wen SMG模型のsine-Gordonボソン化でギャップ領域間のCasimir力を計算。大Lで1/L²、小LではLuttinger parameter Kに依存するべき則を示す。"
+    }
+  ]
+}

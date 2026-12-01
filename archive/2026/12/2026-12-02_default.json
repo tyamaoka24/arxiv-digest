@@ -1,0 +1,43 @@
+{
+  "total_fetched": 480,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.40592",
+      "title": "Lattice QCD and the energy-momentum tensor on the 16-cell honeycomb",
+      "authors": [
+        "Sandor D. Katz",
+        "Daniel Nogradi"
+      ],
+      "categories": [
+        "hep-lat"
+      ],
+      "url": "https://arxiv.org/abs/2611.40592",
+      "abstract": "In previous work we formulated lattice QCD with dynamical Wilson quarks on the 16-cell honeycomb lattice. The construction follows the usual cubic lattice formulation in that gauge fields are associated with links and fermions with sites, but the underlying lattice is different. The 16-cell honeycomb can be thought of as the union of two usual cubic lattices. Once one is given the other is shifted by half a lattice spacing in all directions, leading to 24 nearest neighbors instead of 8. An important consequence is a larger discrete space-time symmetry, leading to smaller cut-off effects in pure gauge and fermionic observables. The fate of doublers from the Wilson term is explained in detail. The smaller space-time symmetry breaking relative to the cubic lattice also leads to more protection from operator mixing and less breaking up of continuum $O(4)$ irreducibles into lattice symmetry irreducibles. As an example we show that the traceless energy-momentum tensor requires just two independent renormalization constants on the 16-cell honeycomb (same as in the continuum), and not four, as on the cubic lattice. The findings carry over to the 2-point function at non-zero space-time separation and the number of tensor structures with potential divergences, from the contact terms, is also reduced.",
+      "score": 87,
+      "reason": "🔷 16-cellハニカム格子は立方格子より大きな離散時空対称性を持ち、Wilsonダブラーの運命も詳述。格子正則化の離散対称性の視点で興味深い 🧩",
+      "summary": "⚛️ 2つの立方格子を半格子ずらした格子上の動的Wilson QCD。対称性の向上で演算子混合が抑制され、トレースレスEMTの繰り込み定数が連続理論と同じ2個で済むことを示す 📐"
+    },
+    {
+      "arxiv_id": "2611.40971",
+      "title": "Large-$N$ chiral dynamics from twisted volume reduction with chiral quarks",
+      "authors": [
+        "Claudio Bonanno",
+        "Margarita Garc'ia P'erez",
+        "Antonio Gonz'alez-Arroyo",
+        "Ken-Ichi Ishikawa",
+        "Masanori Okawa",
+        "Dario Panfalone"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2611.40971",
+      "abstract": "We investigate chiral dynamics in large-$N$ QCD on the lattice adopting a chiral quark discretization, and exploiting the Twisted Eguchi--Kawai (TEK) formulation of the theory. We present results in the continuum limit for the chiral condensate, extracted from the low-lying Dirac spectrum according to Random Matrix Theory predictions, and for the quark mass dependence of several quantities down to the chiral limit: the pion mass, the pion decay constant, and the rho meson mass. These determinations are then compared with recent large-$N$ TEK results obtained with a non-chiral Wilson discretization.",
+      "score": 85,
+      "reason": "🌀 カイラルな格子クォークでlarge-N QCDのカイラル力学を連続極限まで追う。Wilson離散化との比較で格子カイラル対称性の役割が見える 🔍",
+      "summary": "🧮 Twisted Eguchi-Kawai還元＋カイラル格子クォークでDiracスペクトルからRMTでカイラル凝縮を抽出、π質量・崩壊定数・ρ質量のクォーク質量依存をカイラル極限まで評価 📊"
+    }
+  ]
+}

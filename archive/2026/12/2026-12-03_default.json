@@ -1,0 +1,91 @@
+{
+  "total_fetched": 333,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.01398",
+      "title": "Anomaly cancellation and the existence of gauge-invariant Weyl measures on the lattice",
+      "authors": [
+        "Xing-Bo Yuan"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-th",
+        "math-ph",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2612.01398",
+      "abstract": "Overlap Weyl fermions define chiral gauge theories on the lattice once a smooth, local and gauge-invariant integration measure is found. L\\\"uscher constructed such a measure for anomaly-free abelian theories, under an additional odd-charge multiplicity assumption in sectors with magnetic flux. We show that, for every compact connected gauge group, on rectangular lattice four-tori at Wilson parameter and kernel mass one and for sufficiently smooth gauge fields, such a measure exists if and only if two anomalies cancel: the cubic anomaly on the whole Lie algebra, including its mixed terms, and Witten's $\\mathrm{SU}(2)$ anomaly on the long-root $\\mathrm{SU}(2)$ of every simple factor. The proof constructs the current explicitly, and its key steps do not depend on the representation: ordered colour traces control locality, and a reduction of five-dimensional histories to long-root subgroups controls integrability. Every spectrum that is anomaly-free in the continuum thus admits the lattice measure, but the converse fails: lattice tori do not detect the mixed gauge-gravitational anomaly and, when the torsion of the fundamental group is not cyclic, certain further global anomalies; for example, a trifundamental Weyl fermion admits a lattice measure on every lattice torus but is anomalous on other spacetimes. The result extends Craig's recent construction to every spectrum satisfying the two anomaly-cancellation conditions. In particular, it treats the Standard Model directly and establishes the existence of a local measure for a single $\\mathbf{16}$ of $\\mathrm{Spin}(10)$.",
+      "score": 95,
+      "reason": "🔥格子カイラルゲージ理論の核心！Lüscher測度の存在条件を任意のコンパクト群へ拡張し、標準模型や単一16を直接扱う。軸性荷・3450模型研究と直結📌",
+      "summary": "🧮オーバーラップWeyl測度は立方アノマリーとWitten SU(2)アノマリー相殺時のみ存在と証明。格子トーラスは重力混合アノマリー等を検出できない点も指摘🔍"
+    },
+    {
+      "arxiv_id": "2612.00849",
+      "title": "Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on $\\mathbb R^2 \\times T^2$ with 't Hooft flux",
+      "authors": [
+        "Tatsuhiro Misumi"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-th",
+        "math-ph",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2612.00849",
+      "abstract": "We prove the existence of a glueball as a two-particle bound state at weak coupling in pure SU(2) Wilson lattice gauge theory on $\\mathbb R^2 \\times T^2$ with one unit of magnetic 't Hooft flux, for a fixed number $N$ of sites in each compact direction. The torus size is $L=aN$, where $a$ is the lattice spacing. The flux removes all compact adjoint zero modes, giving a free gap $\\omega_0$ in lattice units, where $\\omega_0=2\\operatorname{arcsinh}[\\sin(\\pi/(2N))]$. For every integer $N\\geq2$ and sufficiently small bare coupling $g_0$, we construct an infinite-volume vacuum with both compact center symmetries unbroken, prove exponential clustering and an area-law upper bound for Wilson loops in the noncompact plane, and show that the mass gap in lattice units tends to $\\omega_0$ as $g_0\\to0$. The lightest excitations are torelons, which carry electric flux around the torus. The Yang-Mills interaction binds two torelons into a glueball of mass $m_{\\rm gl}=2m_{\\rm ch}-g_0^4 f/L+\\mathcal O(g_0^5/L)$, where $m_{\\rm ch}$ is the lowest torelon mass and the leading coefficient $f$ depends on the polarization mass splitting and has an explicit positive lower bound for every $N$. The glueball lies strictly below the interacting two-torelon threshold at zero total compact and noncompact spatial momentum, is the lightest center-neutral excitation and couples to magnetic plaquette operators. Whereas the free gap has a kinematical origin in the flux, the binding is a dynamical effect of the Yang-Mills interaction. The proof combines a global bound on the Wilson action, a convergent expansion that controls large fields, and a two-particle irreducible kernel analytic beyond the threshold. Readers interested primarily in the physics may read Secs.I-III and X independently of the detailed mathematical proofs.",
+      "score": 93,
+      "reason": "🤝共同研究者 Misumi 氏の単著！'t Hooft flux 付き格子SU(2)でグルーボール束縛状態と質量ギャップを弱結合で厳密に証明する意欲作✨",
+      "summary": "📐R²×T²上Wilson格子理論でflux が随伴ゼロモードを除去し自由ギャップ生成。2つのtorelon が束縛しグルーボールが閾値下に現れることを収束展開で示す🧲"
+    },
+    {
+      "arxiv_id": "2612.00418",
+      "title": "Two-colour $\\mathrm{QCD}_2$, Cartan geometry and baryon binding",
+      "authors": [
+        "S. Voloshyn"
+      ],
+      "categories": [
+        "hep-lat"
+      ],
+      "url": "https://arxiv.org/abs/2612.00418",
+      "abstract": "We derive an exact character dual of two-dimensional \\(\\SU(2)\\) lattice gauge theory with staggered fermions, resolving the one-flavour site tensor by Wigner \\(9j\\) recouplings. A unit adjoint axis gives an exact link factorization into a tangent displacement and a \\(\\mathrm{Spin}(2)\\) rotation, with an explicit induced Haar measure. Plaquette closure defects admit local insertions in the dual. This rewriting preserves the background area. Replacing it by the coframe area defines a distinct Cartan gravity deformation, whose compact Poisson-sigma sector we quantize. The chemical potential supplies a fugacity for every oriented quark winding. An exact cylinder solution shows that the original Cartan Wilson loop retains dilaton-position dependence at finite torsion coupling, obstructing its identification with a topological BF Wilson line. We compute a two-flavour static transfer spectrum for the projected topological source model. Independently, a controlled fourth-order spatial-hopping expansion of fixed-background Hamiltonian two-colour QCD gives the mobile baryon dispersion and a flavour-singlet two-baryon bound state. The latter lowers an upper bound on the onset chemical potential below the one-baryon threshold. We also give the general-colour Pieri projector and exhibit occupation sectors where complete colour regrouping retains a negative weight on the torus, alongside positive open-ladder sectors.",
+      "score": 87,
+      "reason": "🧩2次元SU(2)格子ゲージ理論をスタッガードフェルミオン込みで厳密に双対化。ハミルトニアン形式の展開も含み手法面で参考になる📘",
+      "summary": "🔄Wigner 9j再結合でサイトテンソルを分解し指標双対を導出。Cartan重力変形やハミルトニアン2カラーQCDのホッピング展開で2バリオン束縛状態を得る⚛️"
+    },
+    {
+      "arxiv_id": "2612.01496",
+      "title": "Infrared TQFT and Boundary Phases of Confining $(SU(4)/\\mathbb{Z}_2)_0$ Yang-Mills Theory",
+      "authors": [
+        "Jin Chen",
+        "Zhihao Duan",
+        "Qiang Jia",
+        "Sungjay Lee"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.01496",
+      "abstract": "Pure $SU(4)$ Yang-Mills theory with the $\\mathbb{Z}_2$ subgroup of its center gauged has two $\\mathbb{Z}_2$ one-form symmetries $\\mathbb{Z}_2^e\\times\\mathbb{Z}_2^m$. The theory is known to exhibit a mixed 't Hooft anomaly of Bockstein type. Assuming confinement with a mass gap, the anomaly forbids a trivially gapped vacuum. We construct the infrared topological field theory of the confining vacuum. It is a $\\mathbb{Z}_2$ gauge theory in which the electric symmetry fractionalizes on the magnetic surface. We then study the boundaries of the confining vacuum. The two simplest gapped boundaries each break one of the two symmetries $\\mathbb{Z}_2^e\\times\\mathbb{Z}_2^m$. A boundary that preserves both symmetries carries a toric code glued to the bulk. The toric code boundary can be deformed continuously into the gapped boundary with the broken magnetic symmetry $\\mathbb{Z}_2^m$. The transition between the two is described by the Ising$^\\ast$ theory. The confining vacuum therefore admits a critical boundary that can be reached by tuning a single parameter.",
+      "score": 86,
+      "reason": "🌀混合't Hooftアノマリーから閉じ込め真空のIR TQFTと境界相を構成。アノマリー・境界モードの視点で読み応えあり🧱",
+      "summary": "🔢(SU(4)/Z₂)₀ YMのZ₂^e×Z₂^m 一形式対称性のBockstein型アノマリーを解析。対称性保存境界はtoric code を伴い、Ising*臨界境界へ連続変形可能🎯"
+    },
+    {
+      "arxiv_id": "2612.00218",
+      "title": "Monopole cores single out the Standard Model hypercharge",
+      "authors": [
+        "Triparno Bandyopadhyay"
+      ],
+      "categories": [
+        "hep-ph",
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.00218",
+      "abstract": "A consistent quantum field theory must cancel its chiral gauge anomalies. For the Standard Model to hold at all scales, its fermions must cancel them, yet with three generations and gauge group $SU(3)\\times SU(2)\\times U(1)/Z_6$ infinitely many hypercharges do. If the gauge group is faithful and all allowed magnetic charges exist, monopoles single out the observed one: we prove its minimal monopole alone binds the fewest chiral modes, and only its idealised core has a four-fermion boundary with no more entropy than one Callan--Rubakov core per generation.",
+      "score": 85,
+      "reason": "🧲カイラルゲージアノマリー相殺とモノポールのカイラルモードから標準模型ハイパーチャージを選別。アノマリー×境界自由度の面白い組合せ💡",
+      "summary": "⚖️忠実なSU(3)×SU(2)×U(1)/Z₆で全磁荷が存在すると仮定し、最小モノポールが束縛するカイラルモード数最小かつCallan-Rubakov型芯境界のエントロピー条件で観測値を特定🔬"
+    }
+  ]
+}

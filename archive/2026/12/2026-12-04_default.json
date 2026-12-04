@@ -1,0 +1,58 @@
+{
+  "total_fetched": 268,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.03852",
+      "title": "Exact bosonized phases as a benchmark for the lattice $\\eta$ invariant in two dimensions",
+      "authors": [
+        "Okuto Morikawa",
+        "Soma Onoda"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.03852",
+      "abstract": "In anomaly-inflow formulations of lattice chiral gauge theories, the phase of the fermion weight is a lattice counterpart of the $\\eta$ invariant; its behavior on rough gauge fields, however, has not been understood so far. In this paper, we show that for two-dimensional $U(1)$ chiral gauge theories the bosonized lattice theory evaluates this phase exactly and robustly, and we clarify which part of the weight is fixed at finite lattice spacing and which part is left to the continuum limit. For the 3-4-5-0 model on a torus with vanishing flux, the phase of the Villain-type bosonic partition function at the free-fermion radius, with the spin structure supplied by an Arf sign, coincides with that of the continuum Weyl determinant at any lattice spacing without counterterms, for every gauge field with no plaquette at $-1$; this is nothing but the phase of continuum fermions on the interpolated lattice field. This radius, like the spin structure, must be imposed at finite lattice spacing. The modulus from lattice fermions is left to the continuum limit; the hybrid weight is discontinuous at finite spacing, because zeros of the modulus are displaced from vortices of the phase, but converges uniformly whenever the modulus does. Then, using this benchmark, we examine the boundary-fermion determinant of Yonekura. Away from its zeros, the phase converges as $a^2$ without counterterms on smooth backgrounds. On Gaussian ensembles of rough fields, the median phase deviation induced by the transverse field is about $0.025(q_{\\max}ea)^2$ for weak fields; the phase, however, depends on the bulk extension once plaquette angles of the largest charge exceed $\\pi$, and no operator that sees only the charge-$q$ links can resolve such fields. We hope that this benchmark will be useful to test lattice $\\eta$ invariants in four dimensions.",
+      "score": 97,
+      "reason": "🎯 3450模型の格子カイラルゲージ理論で、η不変量の位相を有限格子間隔で厳密に評価するベンチマーク。研究の直接延長線上で必読⚛️",
+      "summary": "2D U(1)カイラル理論をVillain型ボソン化で扱い、自由フェルミオン半径とArf符号で位相が連続Weyl行列式と一致。米倉の境界フェルミオン行列式の収束をa²で検証📐"
+    },
+    {
+      "arxiv_id": "2612.04305",
+      "title": "Monodromy defects, anomalies, and spontaneous symmetry breaking",
+      "authors": [
+        "Philip Boyle Smith",
+        "Marco Caramanti",
+        "Gabriel Cuomo",
+        "Michele Tortora",
+        "Yifan Wang"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el"
+      ],
+      "url": "https://arxiv.org/abs/2612.04305",
+      "abstract": "Monodromy defects are defects along which open topological symmetry operators end, and are ubiquitous in statistical and quantum systems. 't Hooft anomalies constrain the realization of symmetries on monodromy defects and, in particular, can force their spontaneous breaking. We analyze in detail the implications of global anomalies in $3d$, particularly the time-reversal anomaly of Majorana fermions on the fermion parity twist defect, and test our findings in controlled models including free fermions and the Gross-Neveu fixed point at large $N$. For eight Majorana fermions, we show that symmetry breaking leads to exotic scattering off the defect, with outgoing excitations belonging to a twisted sector, as in the monopole scattering puzzle. Upon reducing on the transverse circle, the Maldacena-Ludwig boundary condition realizes this process. We also discuss applications to defects in QED$_3$-matter theories and QCD$_4$ with massless fermions. Finally, we argue that certain recently introduced crosscap defects can be interpreted as endpoints of fermion-parity monodromy lines and carry fractional spin determined by the anomaly in three dimensions.",
+      "score": 87,
+      "reason": "🧩 't Hooftアノマリーがモノドロミー欠陥上で対称性の自発的破れを強制する機構を解析。欠陥・境界モードとアノマリーの関係として興味深い🔍",
+      "summary": "3Dマヨラナフェルミオンの時間反転アノマリーをフェルミオンパリティ捻れ欠陥で調べ、自由フェルミオン・大N Gross-Neveuで検証。8体では捻れセクターへの散乱が生じる🌀"
+    },
+    {
+      "arxiv_id": "2612.03296",
+      "title": "Non-invertible Symmetries and Emergent Maxwell Theories in $\\mathbb{Z}_N$ Lattice Gauge Theories",
+      "authors": [
+        "Satoshi Yamaguchi"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.03296",
+      "abstract": "We investigate the photon phase of four-dimensional $\\mathbb{Z}_N$ lattice gauge theory with generalized plaquette actions. At a self-dual point, the theory has a non-invertible duality symmetry. For $N\\ge 4$, the theory is known to have a photon phase in which the low-energy effective theory is Maxwell theory. If a self-dual point lies in this phase, the non-invertible symmetry fixes the Maxwell coupling. We compute this coupling numerically for $N=4$ and find good overall agreement with the theoretical prediction.",
+      "score": 85,
+      "reason": "🔗 Z_N格子ゲージ理論の自己双対点にある非可逆対称性が、光子相のMaxwell結合を固定することを示す。格子上の離散対称性の新しい活用例✨",
+      "summary": "一般化プラケット作用の4D Z_N格子ゲージ理論で、自己双対点が光子相にあれば非可逆双対対称性がMaxwell結合を決定。N=4で数値計算し理論予言と良く一致📊"
+    }
+  ]
+}

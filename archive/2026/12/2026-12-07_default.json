@@ -1,0 +1,78 @@
+{
+  "total_fetched": 277,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.05797",
+      "title": "Lattice chiral triality and the Maldacena-Ludwig boundary condition in the fermionic Villain model",
+      "authors": [
+        "Tokiro Numasawa",
+        "Keita Tsuji",
+        "Masataka Watanabe"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-lat"
+      ],
+      "url": "https://arxiv.org/abs/2612.05797",
+      "abstract": "Motivated by the fermion-monopole scattering problem, we study how a fermion wavepacket reflects from the Maldacena-Ludwig boundary in an exactly solvable lattice model. Using four copies of the fermionic modified Villain model, we gauge the chiral fermion parity and construct a non-invertible lattice operator that implements chiral triality. We derive its action on a pair of left-moving fermions: their product maps to two spinor twist operators joined by a chiral fermion parity string. Applying triality to the $SO(8)$ Gross-Neveu interaction gives a fermionic modified Villain realization of the Fidkowski-Kitaev interaction. Taking its strong-coupling limit on a half-line yields the Maldacena-Ludwig boundary and its residual Gauss law constraint. We verify the boundary condition from the finite-size spectrum and follow the scattering in real time. When a left-moving wavepacket carrying unit charge in one flavor reflects from the boundary, the outgoing right-moving wavepacket carries a mean charge of $1/2$ in each of the four flavors. We construct a microscopic operator with these spinor charges at the endpoint of a $(-1)^{F_R}$ string extending to the boundary and confirm that the fermion is scattered into the twisted sector spinor particle.",
+      "score": 93,
+      "reason": "🧩格子上で非可逆なカイラル・トライアリティ演算子を構成し、Maldacena-Ludwig 境界を厳密に実現⚛️ 格子カイラル対称性・境界モードの研究に直結",
+      "summary": "🔬4組のフェルミオン的修正Villain模型でカイラルフェルミオンパリティをゲージ化。SO(8) GN相互作用からFidkowski-Kitaev型を得て、境界散乱で電荷1/2分配を実時間で確認"
+    },
+    {
+      "arxiv_id": "2612.04479",
+      "title": "$3+1$D $SU(2)$ Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic",
+      "authors": [
+        "Raghav G. Jha",
+        "Jaber I. Taher",
+        "Bojko N. Bakalov",
+        "Alexander F. Kemper"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-lat",
+        "hep-th",
+        "nucl-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.04479",
+      "abstract": "We present the first study of the ground state of $(3{+}1)$-dimensional SU(2) Hamiltonian lattice gauge theory with staggered fermions in the hardcore-gluon truncation, using gauge-invariant dressed sites and tree tensor networks (TTNs). Solving the non-Abelian Gauss law at every vertex gives a local Hamiltonian with site dimensions $13$, $30$, $72$, and $178$ at corner, edge, face, and bulk vertices. On a $4\\times4\\times4$ lattice, which corresponds to $384$ qubits, we follow the electric, magnetic, and particle densities, the entanglement and bounds on nonlocal magic from strong to weak coupling. Exact diagonalization of the $2\\times2\\times2$ lattice shows that the entanglement comes from mesons (quark--antiquark pairs joined by flux through the cut) at strong coupling and from closed flux loops that pierce the cut at weak coupling; the two channels exchange dominance at $g\\approx1.2$, close to the first-order perturbative estimate $g\\approx1.25$. On the $4\\times4\\times4$ lattice at bond dimension $256$, the mean plaquette rises as $g$ decreases, and the particle density has a broad maximum at intermediate coupling around $g \\approx 1.2$. The entanglement entropy and the upper bound on the nonlocal magic are nearly proportional and are among the observables most sensitive to the bond dimension. Unlike in one and two spatial dimensions, the upper bound on nonlocal magic shows no clear peak in the crossover region, possibly because it has not converged. Our TTN states capture most of the meson contribution to the entanglement but little of the loop contribution. Since the entanglement of a gapped ground state is conjectured to grow with the area of the cut, the bond dimension needed to reproduce it grows at least exponentially with that area, which makes three-dimensional non-Abelian gauge theories at weak coupling natural targets for fault-tolerant quantum computers",
+      "score": 87,
+      "reason": "🧮3+1次元ハミルトニアン格子ゲージ理論をスタッガード fermion 付きで初めてTTN解析💡 スタッガード Hamiltonian 形式の実装例として参考になる",
+      "summary": "🌐SU(2)ヤン・ミルズ+スタッガード fermion をhardcore-gluon切断で扱い、Gauss則を解いた局所模型を4³格子で計算。エンタングルメントの起源が g≈1.2 で中間子→フラックスループに交代"
+    },
+    {
+      "arxiv_id": "2612.06275",
+      "title": "Covariant and consistent anomalies from form-factor bootstrap",
+      "authors": [
+        "Hiren Kakkad",
+        "Rémy Larue",
+        "Alexander Ochirov"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.06275",
+      "abstract": "We derive the form of the Weyl, chiral, diffeomorphism and Lorentz anomalies from minimal on-shell symmetry and consistency considerations, instead of computing them via regularization- and model-dependent loop integration. Each (consistent) anomaly is defined as the variation of the one-loop effective action under a classical symmetry. We bootstrap its (covariant counterpart's) form factor in terms of four-dimensional momenta and polarization vectors at three points --- the lowest multiplicity at which it is visible on shell. The inputs are Lorentz invariance, Bose symmetry and the C, P and CPT properties of the anomaly. Covariance is imposed as gauge invariance of the external gauge-boson and graviton legs while the anomalous-current leg is off shell. The surviving structures involve linearized field strengths and curvatures, which uplift directly to covariant anomaly functionals, leaving a few real prefactors for an explicit loop computation. The chiral, diffeomorphism and Lorentz anomalies only arise from chiral fermions, and the gauge-anomaly cancellation conditions follow. The diffeomorphism and Lorentz anomalies survive only in the mixed sector of one abelian gauge boson and one graviton. The Weyl anomaly cannot contain the much-debated P-odd Pontryagin densities for any field content, chiral fermions included. Finally, we show how consistent anomalies may similarly be bootstrapped, recovering the relative 1/3 factor between the two sectors of the consistent axial anomaly.",
+      "score": 86,
+      "reason": "⚖️カイラル・重力アノマリーを正則化に依らず on-shell ブートストラップで導出📐 アノマリー相殺条件を対称性のみから再構成する視点が新鮮",
+      "summary": "🔍1ループ有効作用の変分の3点フォームファクターをLorentz不変性・Bose対称性・C/P/CPTから決定。Weyl/カイラル/微分同相/Lorentzアノマリーと共変・整合形の関係を整理"
+    },
+    {
+      "arxiv_id": "2612.04487",
+      "title": "Fermion-Monopole Scattering: From Instantons to Rotor and Back",
+      "authors": [
+        "Hao Geng",
+        "Zekai Wang"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.04487",
+      "abstract": "It has recently been confirmed that Abelian instantons and the fermion-rotor model produce the same anomalous Callan-Rubakov correlators in the weak-coupling and low-energy limit. Their relation is less clear for single-fermion scattering, where the monopole unitarity puzzle concerns the identity of the outgoing state. We extend the Abelian instanton analysis from a Dirac monopole to a smooth 't Hooft-Polyakov monopole. The resulting gauge-invariant low-energy theory retains both the photon and the dynamical phase of the W-boson condensate inside the monopole core. In the weak-coupling and point-core limit, we exhibit SU(2) instantons that reduce to winding configurations of the compact rotor, with matching effective actions and fermion zero-mode wavefunctions. We call these configurations $\\textit{isorotation instantons}$. Both the instantons and the winding rotor configurations are on shell even in the absence of fermion insertions. In both descriptions, the fermion zero modes generate the 't Hooft vertices responsible for the anomalous Callan-Rubakov correlators. We also construct an explicit dictionary between rotor operators and operators in the gauge-invariant theory. The rotor twist combines the phase of the W-boson condensate at the time the fermion crosses the core with a Wilson line along its outgoing trajectory. Only the zero-winding sector contributes to the twist-dressed fermion two-point function, which reduces to the free chiral propagator in the weak-coupling and low-energy limit. This dictionary gives an explicit four-dimensional uplift of the twist-dressed outgoing fermion. The non-instantonic two-point function resolves the monopole unitarity puzzle while preserving electric charge and flavor quantum numbers.",
+      "score": 85,
+      "reason": "🧲フェルミオン-モノポール散乱(Callan-Rubakov)をインスタントンとローター模型で統一的に理解🌀 フェルミオン零モードと 't Hooft vertex の役割が明快",
+      "summary": "📘Diracモノポールから滑らかな 't Hooft-Polyakov モノポールへ拡張。'isorotation instanton' が回転子の巻き付き配位に帰着し、有効作用と零モード波動関数が一致することを示す"
+    }
+  ]
+}

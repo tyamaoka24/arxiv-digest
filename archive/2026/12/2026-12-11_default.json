@@ -1,0 +1,56 @@
+{
+  "total_fetched": 225,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.14785",
+      "title": "Extending large $N$ twisted volume reduction to the Veneziano limit, $\\mathcal{N}=4$ super Yang-Mills and other theories",
+      "authors": [
+        "Antonio Gonz'alez-Arroyo"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.14785",
+      "abstract": "We show how to couple matter fields to the twisted Eguchi-Kawai model. These matter fields can be fermionic or bosonic and transform in any representation of the gauge group SU(N). The construction involves a generalization of the familiar Bloch momentum. We show that correlation functions of any number of fermion bilinears carrying arbitrary momenta can be computed in the reduced model, with spatial momentum entering through insertions of twist-eater matrices. This gives access, directly at $N=\\infty$, to dispersion relations, form factors, couplings among mesons and resonance widths. We also construct a reduced model for QCD in the Veneziano limit, with $N_f/N$ fixed. Its fermion determinant coincides exactly with that of quarks propagating in a box of size $(\\sqrt{N})^4$. When $N_f$ is a multiple of $N$, it can be interpreted as a one-point model with a combined colour-flavour twist. The same construction applies to two-index representations, opening the way to a test of orientifold planar equivalence. Finally, we show how to apply twisted reduction to the supersymmetric lattice formulation of $\\mathcal{N}=4$ super Yang-Mills theory on the $A_4^*$ lattice, preserving its exact lattice supersymmetry. Our work extends previous ones regarding non-dynamical quarks in the fundamental representation and dynamical ones in the adjoint.",
+      "score": 90,
+      "reason": "🧮 縮約模型に任意表現のフェルミオンを結合する新しい格子定式化。A₄*格子上のN=4 SYMでも厳密な格子超対称性を保つ点が注目✨ 格子フェルミオンの新定式化として参考になる。",
+      "summary": "📦 twisted Eguchi-Kawai模型に物質場を導入し、N=∞で分散関係や形状因子へ到達。N_f/N固定のVeneziano極限QCDの縮約模型も構成🔬"
+    },
+    {
+      "arxiv_id": "2612.13937",
+      "title": "(Non-)Invertible Surfaces Under Gauging and Across Proliferation Transitions",
+      "authors": [
+        "Matthew Buican",
+        "Okasha Uddin"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el",
+        "math-ph",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2612.13937",
+      "abstract": "We study two closely related problems in $2+1$d QFT: the mapping of (non-)invertible surfaces under 1-form symmetry gauging and the fate of these surfaces across proliferation transitions. Building on known results, we argue that, in certain classes of theories, 1-form symmetry gauging maps a given surface to images labelled by the allowed 1-form symmetry gaugings in the $1+1$d defect theory and their direct sums. We derive these results from the more general perspective of orbifold completion and show that gaugings of our type form a particularly \"computable\" class of orbifold completions. We then study proliferation transitions on the lattice and in the continuum, concentrating on theories describing the Ising$^*$ transition between the toric code and the gauged ferromagnet. Our main focus is on configurations involving the electric condensation surface, $\\mathcal{S}_e$ (whose spatial slice is sometimes referred to as the \"Cheshire string\"). We argue that the images of $\\mathcal{S}_e$ under gauging that are symmetric under the dual $\\mathbb{Z}_2$ 0-form symmetry agree with the corresponding images across the proliferation transition only if the defect couplings preserve a symmetry that organizes the vacua into a single orbit. Since the proliferated phase does not enforce this symmetry, defects generically give rise to different images. We also contrast lattice and continuum UV defects that flow to $\\mathcal{S}_e$ and are condensation surfaces at short distances with those that only flow to condensation surfaces at long distances.",
+      "score": 88,
+      "reason": "🧩 1-form対称性のゲージ化と増殖転移で(非)可逆な面欠陥がどう写るかを、格子と連続の両面から比較。一般化対称性と格子実現の関係を考える上で示唆的✨",
+      "summary": "🔗 2+1次元QFTでorbifold completionによりゲージ化後の面欠陥を導出。Ising*転移では電気凝縮面の像が、欠陥結合の対称性に応じて変わると議論🌀"
+    },
+    {
+      "arxiv_id": "2612.14456",
+      "title": "Non-Invertible CP Symmetries in the Two-Higgs-Doublet Model",
+      "authors": [
+        "Hajime Otsuka"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.14456",
+      "abstract": "We classify the quantum realizations of generalized CP in the renormalizable two-Higgs-doublet model using finite topological walls coupled to hypercharge flux. We first determine whether a given CP symmetry of the scalar potential and Yukawa interactions survives as an ordinary quantum symmetry. If the transformation has no ordinary realization, we give necessary and sufficient conditions for a finite wall to realize CP as a non-invertible symmetry. In particular, we demonstrate that at the hypercharge angle $\\theta_Y=\\pi/4$, a lepton-specific (Type-X) model has two non-invertible CP symmetries. One exchanges the two Higgs vacua, whereas the other remains unbroken in each vacuum and forbids an electron electric dipole moment. The Witten effect induces an electric charge on a given magnetic probe in each vacuum. We find that $\\theta_Y$ and the phases of the fermion mass determinants fix the sum of these two charges modulo the elementary charge $e$. At the minimum purely electromagnetic flux $6\\pi/e$, the opposite charges required by ordinary CP are absent from both vacua.",
+      "score": 86,
+      "reason": "⚡ 量子論で通常の対称性として実現できないCPを、非可逆対称性として実現できる条件を分類。hep-phだがアノマリー・離散対称性の議論に直結する✨",
+      "summary": "🧲 2HDMの一般化CPをハイパー電荷流束と結合した有限トポロジカル壁で解析。θ_Y=π/4のType-X模型は2つの非可逆CPを持ち、片方は電子EDMを禁じる🔍"
+    }
+  ]
+}

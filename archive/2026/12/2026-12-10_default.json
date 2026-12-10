@@ -1,0 +1,65 @@
+{
+  "total_fetched": 260,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.13106",
+      "title": "Invertible phases of 1D parafermions via equivariant graded central simple algebras and their Brauer group",
+      "authors": [
+        "Thomas Quella",
+        "Brae Vaughan-Hankinson"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th",
+        "math-ph",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2612.13106",
+      "abstract": "We classify invertible phases of $\\mathbb{Z}_N$ parafermions in one dimension with on-site symmetry $G$ using the formalism of equivariant $\\mathbb{Z}_N$-graded central simple algebras. This is achieved by re-interpreting the dual classification of $G$-symmetric bosonic SPT phases in terms of a novel paracohomology. The stacking law of parafermion phases in terms of paracohomology invariants is obtained from the Brauer group of Morita equivalence classes of equivariant $\\mathbb{Z}_N$-graded central simple algebras under the graded tensor product, and shown to be non-abelian in general.",
+      "score": 88,
+      "reason": "🧩 SPT相の分類を代数的に整理した論文。Z_Nパラフェルミオンへの拡張で、スタッキング則が一般に非可換になる点が面白い✨ 離散対称性とアノマリーの研究に示唆あり。",
+      "summary": "🔗 対称性Gを持つ1次元Z_Nパラフェルミオンの可逆相を、同変次数付き中心的単純代数で分類。スタッキング則をBrauer群とパラコホモロジーから導出📐"
+    },
+    {
+      "arxiv_id": "2612.13507",
+      "title": "Exploring the anomalous Tolman-Ehrenfest law in 1+1 dimensional spin system",
+      "authors": [
+        "Paolo Braccia",
+        "Maxim Chernodub",
+        "Andrea Palermo"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.stat-mech",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.13507",
+      "abstract": "According to the Tolman-Ehrenfest law, a system in a stationary gravitational background exhibits a spatially varying temperature profile even in global thermal equilibrium. This spatial inhomogeneity reflects the fact that thermal energy, like any other form of energy, is subject to gravity. Quantum anomalies can affect thermal fluctuations, leading to a deviation of thermodynamic quantities from their Tolman-Ehrenfest values. By exactly diagonalizing a lattice spin system, we investigate the properties of free Dirac fermions in curved (1+1)-dimensional spacetime, focusing on the anomalous contribution to the local energy density. Our numerical results support the predictions of continuum quantum field theory, demonstrating, in particular, that sufficiently strong spatial variations of the gravitational background can render the local energy density negative.",
+      "score": 86,
+      "reason": "🌡️ 量子アノマリーの効果を格子スピン系で直接検証。格子正則化とアノマリー、重力背景を結ぶ研究で、格子・GR両方の関心に合う🎯",
+      "summary": "🔬 曲がった1+1次元時空の自由Dirac fermionを格子上で厳密対角化。Tolman-Ehrenfest則からのずれが連続QFTの予言と整合し、局所エネルギー密度が負になり得ると確認📉"
+    },
+    {
+      "arxiv_id": "2612.13334",
+      "title": "Tensor network simulation of baryon structure in two-dimensional QCD",
+      "authors": [
+        "Sebastian Grieninger",
+        "Florian Hechenberger",
+        "Tommaso Rainaldi",
+        "Felix Ringer",
+        "Ismail Zahed"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-lat",
+        "nucl-th",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13334",
+      "abstract": "We investigate the quark structure of single-flavor baryons using a Hamiltonian formulation of two-dimensional QCD and symmetry-preserving tensor networks. On an infinite lattice, we construct baryon momentum eigenstates whose equal-time quark correlations give access to the quasi-distributions associated with (generalized) parton distribution functions and the light-cone wavefunction. The continuum meson and baryon spectrum agrees with available discretized light-cone quantization results, providing an independent check of the bound-state calculation. The resulting quasi-distributions resolve complementary aspects of longitudinal momentum sharing, from single-quark distributions to correlations in the three-quark amplitude. With increasing baryon momentum, the quasi-PDF contracts toward light-cone support, while the real part of the three-quark amplitude peaks at equal momentum sharing. These results provide a nonperturbative Hamiltonian description of baryon structure in a confining non-Abelian gauge theory and resolve the momentum dependence needed to approach light-cone observables.",
+      "score": 85,
+      "reason": "🧮 ハミルトニアン格子ゲージ理論の実践例。アノマリーは主題でないが、対称性を保つテンソルネットワークで非可換ゲージ理論を扱う手法が参考になる💡",
+      "summary": "⚛️ 無限格子上の2次元QCDでバリオンの運動量固有状態を構成し、準PDFや三クォーク振幅を計算。スペクトルは離散光円錐量子化の結果と一致📊"
+    }
+  ]
+}

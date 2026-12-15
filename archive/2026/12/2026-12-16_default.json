@@ -1,0 +1,45 @@
+{
+  "total_fetched": 446,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.22400",
+      "title": "Lattice realization of the fermion-rotor model",
+      "abstract": "The fermion-rotor model is a simple $(1+1)$-dimensional toy model for monopole-fermion scattering, which was introduced by Polchinski as a continuum theory. Here, we construct a lattice description of the fermion-rotor model. We first show that the interaction term between fermions and a rotor can be mapped to the free fermion Hamiltonian with the Andreev reflection boundary condition, which preserves the axial symmetry. Using the previous lattice realization of Andreev reflection, we obtain the lattice fermion-rotor Hamiltonian. Moreover, we find an exactly conserved charge in the lattice model, corresponding to the combined $U(1)$ symmetry in the continuum theory. Real-time tensor-network simulations show that an incoming fermion produces an outgoing wavepacket with different flavor charges for $N_f=2$, and with fractional flavor charges for $N_f=3$ and $4$. Furthermore, the rotor-dressed propagator supports the interpretation of these excitations as twisted-sector states.",
+      "authors": [
+        "Lento Nagano",
+        "Atsushi Ueda",
+        "Fumika Suzuki",
+        "Koji Terashi",
+        "Aaron Chou"
+      ],
+      "categories": [
+        "hep-lat",
+        "cond-mat.str-el",
+        "hep-ph",
+        "hep-th",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.22400",
+      "score": 93,
+      "reason": "🧲 Polchinski のフェルミオン-ローター模型を格子ハミルトニアンで実現！軸性対称性を保つ境界条件と厳密保存荷の構成は、スタッガード系の保存荷研究に直結 ⚛️",
+      "summary": "🔬 相互作用をAndreev反射境界条件に写像し格子化。連続理論の結合U(1)に対応する厳密保存荷を発見、テンソルネットで分数フレーバー荷の出射を確認。"
+    },
+    {
+      "arxiv_id": "2612.19269",
+      "title": "Chiral Twist Defects in Quantum Electrodynamics",
+      "abstract": "We study (1+1)d chiral defects embedded in (3+1)d massless QED, where they arise as boundaries of non-invertible chiral symmetry operators. Upon winding around these defects in space, the Dirac fermion picks up an axial Aharonov-Bohm phase. For almost every Aharonov-Bohm phase, we construct two chiral defects, stable and paired, whose gravitational anomalies satisfy $|k_{\\mathrm{g}}|\\leq 1$. Charge conjugation symmetry emerges at long distances on the stable defects. On each paired defect, we find a relevant perturbation that breaks charge conjugation. We argue that the resulting defect RG flow ends at the stable defect with the same gravitational anomaly. We also compute the axial current and vacuum energy density induced by these defects far from their locations.",
+      "authors": [
+        "Siwei Zhong"
+      ],
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.19269",
+      "score": 88,
+      "reason": "🌀 4d質量ゼロQEDで非可逆カイラル対称性の境界として現れる2dカイラル欠陥を解析。軸性AB位相と重力アノマリーの制約が面白い ✨",
+      "summary": "📐 軸性AB位相ごとに安定・対の2種の欠陥を構成し|k_g|≤1を示す。対欠陥のC破れ摂動によるRG流と、誘起軸性カレント・真空エネルギーを計算。"
+    }
+  ]
+}

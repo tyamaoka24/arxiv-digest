@@ -1,0 +1,40 @@
+{
+  "total_fetched": 340,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.23130",
+      "title": "Lattice Anomalies: Magical and Nonfactorizable",
+      "abstract": "Lattice anomalies can obstruct onsiteability of symmetry operators while admitting symmetric short-range entangled (SRE) states. Such anomalies exhibit fractional information flow along the boundary, even though this is forbidden for ordinary one-dimensional quantum cellular automata (QCAs). We argue that this apparent puzzle can be resolved by emergent nonfactorizable Hilbert space structures on the boundary associated with symmetric SRE bulk states. For Clifford lattice-anomalous symmetries, we prove that no symmetric stabilizer SRE state can exist and that any symmetric SRE state must carry extensive magic. This obstruction follows from the fact that local Pauli stabilizer constraints lead to a Hilbert space that is factorizable up to local Clifford transformations and therefore cannot support fractional information flow. We then investigate a non-Clifford lattice anomaly admitting a symmetric product state and identify the emergent nonfactorizable structure underlying its fractional boundary flow. We introduce a matrix-valued index of the sector-dependent information flow and generalize the construction to realize fractional flow of $1/m$ for arbitrary integers $m\\geq 2$. Our results highlight the central role of emergent boundary constraints in understanding lattice anomalies and their implications for quantum entanglement and magic.",
+      "authors": [
+        "Shunta Takahashi",
+        "Zhi Li",
+        "Beni Yoshida"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el"
+      ],
+      "url": "https://arxiv.org/abs/2612.23130",
+      "score": 88,
+      "reason": "🧩⚛️ 非オンサイト対称性の格子アノマリーを量子情報（magic・QCA）から解剖。スタッガード系の非オンサイト電荷・アノマリー研究と直結する視点💡",
+      "summary": "📐 Clifford格子アノマリーでは対称SRE状態に安定化子状態は存在せず広範なmagicが必須と証明。境界の非因子化ヒルベルト空間で分数情報流1/mを説明"
+    },
+    {
+      "arxiv_id": "2612.23322",
+      "title": "Anyonic Non-Invertible Subsystem Symmetries and Their Anomalies",
+      "abstract": "We introduce anyonic non-invertible subsystem symmetries in 2+1 dimensions, which arise from anyon permutation symmetries. Their symmetry TFT is a stack of anyon theories in 3+1 dimensions with a diagonal anyon condensation that the permutation leaves invariant. Describing its gapped boundaries by anyon theories on the boundary and gapped junctions with the layers, we derive conditions under which such a symmetry forbids symmetric gapped phases, including those with topological order, so that any system with the symmetry is gapless or breaks it spontaneously. Examples include an order-four permutation of two toric codes, which is not a Kramers-Wannier duality, and a permutation in the twisted $\\mathbb Z_{12}$ gauge theory, for which the invertible symmetry is anomalous and not on-site. For both, we construct explicit lattice models and confirm the predictions numerically: the 1+1d chains underlying the coupled-wire constructions of these models have gapless regimes in which the non-invertible symmetry is unbroken, and gapped phases in which it is spontaneously broken, with degenerate vacua permuted by it. Combining the permutation with lattice isometries can remove the obstruction. With the $90^\\circ$ rotation of the square lattice, the order-four symmetry admits a gapped phase that preserves the lattice translations and the non-invertible crystalline symmetry, and we realize it in a 2+1d lattice model.",
+      "authors": [
+        "Pranay Gorantla",
+        "Po-Shen Hsin"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.23322",
+      "score": 85,
+      "reason": "🔀 非可逆な部分系対称性の't Hooftアノマリーが対称ギャップ相を禁じる条件を導出。格子模型で検証し、格子回転との組合せで障害が消える点も興味深い🧱",
+      "summary": "🧮 2+1次元のエニオン置換由来の非可逆部分系対称性をSymTFTで記述。トーリックコード2層・twisted Z12ゲージ理論の格子模型で数値検証✨"
+    }
+  ]
+}

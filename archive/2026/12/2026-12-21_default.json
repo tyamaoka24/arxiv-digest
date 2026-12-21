@@ -1,0 +1,48 @@
+{
+  "total_fetched": 345,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.28592",
+      "title": "Updated Results of 3+1D Hamiltonian Lattice Gauge Theories with a $θ$-Term",
+      "abstract": "Simulating the topological $\\theta$-term of (3+1)D lattice gauge theories is difficult for Monte Carlo methods due to the sign problem, but can be performed using Hamiltonian approaches such as tensor networks, neural quantum states, and quantum simulations. We revisit the Hamiltonian formulation of the (3+1)D lattice $\\theta$-term derived in [PRD 104, 034504 (2021)] via the transfer-matrix method and correct it by including a previously omitted term proportional to $\\theta^{2}$. We compare the resulting lattice Hamiltonian with the one obtained by directly discretizing the continuum Hamiltonian and show that both agree in the naive continuum limit. For a pure compact U(1) lattice gauge theory on a single cube, we exactly diagonalize both Hamiltonians and compute observables, including the topological charge and susceptibility. Finally, we discuss a recent proposal that, in the presence of a $\\theta$-term, compact QED admits a strong-coupling continuum limit described by a string theory.",
+      "authors": [
+        "Emil Otis Rosanowski",
+        "Giovanni Cataldi",
+        "M. Cristina Diamantini",
+        "Lena Funcke",
+        "Karl Jansen",
+        "Pietro Silvi",
+        "Carlo A. Trugenberger"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-th",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.28592",
+      "score": 87,
+      "reason": "🧮 3+1D Hamiltonian格子でのθ項の定式化を見直し、θ²項の欠落を訂正。Hamiltonian形式での位相的項の扱いは軸性荷やアノマリー研究に直結する重要な基礎。",
+      "summary": "⚛️ 転送行列法によるθ項Hamiltonianにθ²項を追加し、直接離散化版と比較。単一立方体のコンパクトU(1)を厳密対角化し、トポロジカル電荷・感受率を計算 🔍"
+    },
+    {
+      "arxiv_id": "2612.28672",
+      "title": "Simulating (3+1)D SU(2) Hamiltonian lattice gauge theory with a topological $θ$-term",
+      "abstract": "We numerically study the topological $\\theta$-term in (3+1)D pure SU(2) Yang-Mills theory using a sign-problem-free Hamiltonian lattice formulation, exact diagonalization on a single periodic cube, and minimal field truncation. At strong coupling, the ground state changes from the electric vacuum to winding flux loops at a truncation-dependent level crossing, followed by further crossings, all visible in the electric flux, magnetic energy, and topological charge. We also analyze the entanglement entropy to assess prospects for tensor-network and quantum-computing studies at larger volumes.",
+      "authors": [
+        "Giovanni Cataldi",
+        "Emil Otis Rosanowski",
+        "Pietro Silvi",
+        "Lena Funcke"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-th",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.28672",
+      "score": 85,
+      "reason": "🌀 符号問題のないHamiltonian格子定式化で3+1D SU(2) Yang-Millsのθ依存性を調査。Hamiltonian格子での位相的性質の研究として関連度が高い。",
+      "summary": "🔬 単一周期立方体・最小場切断で厳密対角化。強結合で電気的真空から巻きつきフラックスループへの準位交差を観測し、エンタングルメントも解析 📈"
+    }
+  ]
+}

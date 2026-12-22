@@ -1,0 +1,21 @@
+{
+  "total_fetched": 299,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.30922",
+      "title": "$O(a)$ in the Hamiltonian formulation of the Schwinger model with staggered fermions",
+      "abstract": "Based on the Symanzik effective Hamiltonian, we show that simulations in the Hamiltonian formulation of the Schwinger model with staggered fermions are $O(a)$ improved if the shifted bare fermion mass of Dempsey et al. [arXiv:2206.05308] is used combined with periodic boundary conditions. We discuss the improvement for observables including the staggered condensate, the pion decay constant, and the axial Ward identity. We also give an argument for why the open boundary counterpart can be improved by using an effective system size. In addition we present numerical evidence for our theoretical statements.",
+      "authors": [
+        "Paul Ludwig",
+        "Carsten Urbach"
+      ],
+      "categories": [
+        "hep-lat"
+      ],
+      "url": "https://arxiv.org/abs/2612.30922",
+      "score": 93,
+      "reason": "🎯 ハミルトニアン形式のスタッガード fermion を直接扱う論文！軸性 Ward 恒等式や境界条件の扱いは、我々の軸性荷・taste-splitting 研究と直結 🔥",
+      "summary": "📐 Symanzik 有効ハミルトニアンで、Dempsey らのシフト質量＋周期境界なら Schwinger 模型が O(a) 改良されると示す。凝縮・崩壊定数・軸性 WI を検証、開境界は有効系サイズで改良 🧮"
+    }
+  ]
+}

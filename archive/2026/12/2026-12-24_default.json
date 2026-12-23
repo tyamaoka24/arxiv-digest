@@ -1,0 +1,41 @@
+{
+  "total_fetched": 364,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.35678",
+      "title": "Monopole-Higgs phase in a $2$d semi-Abelian Cardy--Rabinovici model on the modified Villain lattice",
+      "authors": [
+        "Nagare Katayama",
+        "Yui Hayashi",
+        "Yuya Tanizaki"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-lat"
+      ],
+      "url": "https://arxiv.org/abs/2612.35678",
+      "abstract": "The Wilson--'t~Hooft classification characterizes the $(3+1)$d gapped phases based on the $1$-form symmetry. According to it, some $SU(4)$ gauge theories with adjoint matters should admit the gapped phase with independent deconfined electromagnetic charges, $W^2$ and $H^2$, which we call the monopole-Higgs phase in this paper. This screening pattern is outside of the standard dual-superconductivity picture, where the gauge dynamics is assumed to be fully Abelianized and the electric and magnetic charges cannot condense simultaneously. To tackle this problem, we extend the 2d Cardy--Rabinovici model to the ``semi-Abelian'' one with the $S_{N=4}$-permutation gauge symmetry. With adding a suitable center-symmetric interaction, we realize the $2$d counterpart of the monopole-Higgs phase and study the order and disorder operators, where the twist-vortex dressing plays the pivotal role. We give a modified Villain lattice construction of the corresponding 't~Hooft operator dressed by twist vortices and extend the classical vacuum construction to $N=m^2$ for prime $m$.",
+      "score": 89,
+      "reason": "🧲 1-form対称性によるギャップ相分類を、修正Villain格子で具体化！'t Hooftアノマリーや位相的場の理論の格子構成への関心に近い一本 🧩",
+      "summary": "🌀 2d Cardy–Rabinovici模型をS_4置換ゲージ対称性で半アーベル化し、モノポール・Higgs相の2d対応物を実現。ツイスト渦を伴う't Hooft演算子も構成 🔬"
+    },
+    {
+      "arxiv_id": "2612.35624",
+      "title": "Hadron masses from the lattice bootstrap",
+      "authors": [
+        "Andrea Guerrieri",
+        "Alessio Miscioscia",
+        "Leonardo Rastelli"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-lat"
+      ],
+      "url": "https://arxiv.org/abs/2612.35624",
+      "abstract": "We show that the spectrum of a lattice gauge theory can be bounded from its Hamiltonian Schwinger-Dyson equations. A hypothetical mass gap implies a positivity condition on vacuum expectation values of commutators; excluding it gives rigorous upper bounds on masses at fixed lattice spacing, in infinite volume, at finite $N$ or directly at $N=\\infty$. The same method estimates decay constants and cubic hadron couplings. In the 't Hooft model the bounds on the four lowest mesons lie close to the exact lattice levels and extrapolate to 't Hooft's spectrum. We also bound the two lightest bosons of adjoint QCD$_2$ at large $N$, and present first results for large $N$ mesons and glueballs in $2+1$ dimensions.",
+      "score": 86,
+      "reason": "🎯 格子ゲージ理論のハミルトニアン形式だけから質量の厳密な上限が得られる新手法。ハミルトニアン格子の研究者に新しい道具となりうる ✨",
+      "summary": "📐 Schwinger–Dyson方程式と正値性から、有限格子間隔・無限体積でハドロン質量を制限。't Hooft模型で厳密値に近く、2+1次元の初期結果も提示 📊"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "total_fetched": 516,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.33953",
+      "title": "Hamiltonian Formulation of Chiral Lattice Gauge Theories",
+      "authors": [
+        "Nathaniel Craig"
+      ],
+      "categories": [
+        "hep-lat",
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.33953",
+      "abstract": "We present a Hamiltonian lattice formulation of chiral gauge theories in $3+1$ dimensions whose mirror fermions are gapped by a pairing field that preserves the gauge symmetry. Our approach is illustrated with two realizations of a gauge-invariant Hamiltonian coupling three generations of $\\mathbf{10}\\oplus\\overline{\\mathbf5}$ fermions to dynamical $\\mathrm{SU}(5)$ gauge fields; the same matter interaction admits the Standard Model gauge group. The first realization provides a rigorous proof of principle, while the second suggests realistic prospects for simulation.",
+      "score": 96,
+      "reason": "🔥 3+1次元カイラル格子ゲージ理論のハミルトニアン定式化！軸性荷・Hilbert空間アプローチの研究と直結し、3450/SU(6)模型の議論にも応用可能 🧩",
+      "summary": "⚛️ ゲージ対称性を保つペアリング場でミラーフェルミオンをギャップ化。3世代10⊕5̄をSU(5)動的ゲージ場に結合した2つの実現を提示 🧪"
+    },
+    {
+      "arxiv_id": "2612.33354",
+      "title": "Lattice anomaly in free fermions",
+      "authors": [
+        "Ken Shiozaki"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall",
+        "hep-th",
+        "math-ph",
+        "math.MP",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.33354",
+      "abstract": "We study the classification of non-onsite quasilocal internal symmetries in $d$-dimensional free-fermion systems and their dynamical consequences for the ground state. By characterizing non-onsite symmetries as onsite symmetries projected onto energetically isolated subspaces in standalone $d$-dimensional systems or detached boundary subspaces in $(d+1)$ dimensions, we derive an exact sequence relating the classification groups of gapped Hamiltonians and unitary transformations. As a consequence of the exact sequence, when all symmetries commute with the single-particle Hamiltonian, any non-onsite symmetry is compatible with a trivial insulating state. By contrast, in the presence of a particle-hole-like or chiral-like symmetry that anticommutes with the Hamiltonian (including the antisymmetry condition in Majorana fermions), any nontrivial non-onsite internal symmetry forbids a trivial insulating state and enforces either a gapless or a nontrivial invertible gapped state. Within this framework, we determine the classification and dynamical consequences of non-onsite symmetries across the ten Altland--Zirnbauer classes. As an application, we show that under internal symmetries without charge conjugation, making the particle-number $U(1)$ symmetry non-onsite never detaches bulk-boundary spectral flow and cannot enforce gaplessness on a standalone free-fermion lattice.",
+      "score": 93,
+      "reason": "🎯 格子アノマリーを自由フェルミオンで系統的分類。非onsite対称性＝スタッガードの軸性荷・非singlet荷の理解に直接効く 💡",
+      "summary": "📐 非onsite準局所対称性を孤立部分空間への射影として特徴づけ完全系列を導出。反可換対称性下では自明絶縁体が禁止される 🔒"
+    },
+    {
+      "arxiv_id": "2612.32506",
+      "title": "The $U(1)$-$\\theta$ Tension and Infrared Dynamics of a Fermionic $CP^{N-1}$ Model",
+      "authors": [
+        "Paolo Di Vecchia",
+        "Francesco Sannino",
+        "Gabriele Veneziano",
+        "Shimon Yankielowicz"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-lat",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.32506",
+      "abstract": "We discuss the interplay of the axial anomaly, the $\\theta$ angle and chiral symmetry in a two-dimensional $CP^{N-1}$ model with $N_g$ generations of $N_f$ flavours of fermions and an attractive four-fermion interaction, a theory that shares with QCD the $U(1)$ problem, a counterpart of the strong-CP problem and $\\theta$ dependence. We do so by integrating out the fundamental fields at large but finite $N$ and identifying the infrared theory as the $SU(N_f)_{N_g}$ Wess-Zumino-Witten model deformed by the fermion mass. We first show that the anomaly gives the pseudoscalar singlet the mass $m_{\\eta'}^2=12N_gN_fm^2/N$, with $m$ the mass of the $z$ quanta, and screens $\\theta$ in the chiral limit, while the continuous chiral symmetry stays unbroken with no condensate. We then show that a fermion mass generates a single scale $M_{\\pi}\\propto m_f^{1/(2-\\Delta)}$, with $\\Delta=(N_f^2-1)/[N_f(N_g+N_f)]$ the dimension of the chiral order parameter, and that the vacuum energy and the topological susceptibility scale as $m_f^{2/(2-\\Delta)}$, with no term linear in $m_f$, up to a crossover mass above which the singlet does not decouple. The tension between the solution of the $U(1)$ problem and the absence of C violation at nonzero $\\theta$, the two-dimensional counterpart of the $U(1)$-CP tension of QCD, emerges without a condensate. For two flavours and more than one generation we find, at leading order in the light mass and within the large-$N$ branch description, a first-order C-breaking transition at $\\theta=\\pi$. As $N_g\\to\\infty$, $\\Delta\\to0$ and the QCD powers, $M_{\\pi}^2\\propto m_f$ and $\\chi_t\\propto m_f$, are recovered.",
+      "score": 86,
+      "reason": "🌀 軸性アノマリー・θ角・カイラル対称性の相互作用を2次元可解模型で解析。U(1)問題の格子外からの見通しとして示唆的 ✨",
+      "summary": "📊 フェルミオン入りCP^{N-1}を大N解析し、IRをSU(N_f)_{N_g} WZW模型と同定。η'質量、θ遮蔽、質量スケーリングを導出 🧮"
+    }
+  ]
+}
